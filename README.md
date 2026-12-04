@@ -11,6 +11,8 @@ Based in Nigeria · Open to remote roles (US, UK, EU hours) · [LinkedIn](https:
 > These platforms belong to clients, so their code is private. This page summarises what I built. For the full technical write-ups (architecture, data models, workflows, AI design and engineering decisions), read the case studies:
 >
 > 📘 **[Enterprise operating system case study](https://github.com/Henry-Adeleke/enterprise-operating-system-case-study)** · 📗 **[Commerce, logistics and AI platform case study](https://github.com/Henry-Adeleke/commerce-logistics-platform-case-study)**
+>
+> 💻 **Public code:** [wallet-payouts-api](https://github.com/Henry-Adeleke/wallet-payouts-api): double-entry ledger, idempotent payouts, signed webhooks and reconciliation in TypeScript, with 39 tests and CI.
 
 ---
 
