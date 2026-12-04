@@ -6,7 +6,7 @@ I design products and build them end to end: requirements, architecture, code, p
 
 In 2026 I personally built two large production platforms: about **494,000 lines of code**, **1,100+ API endpoints**, **244 database models and tables**, **3 mobile apps** and **1,800+ commits**. Before that, I led product on a government revenue platform that has processed **₦6B+ (about $4M)** across **4M+ transactions**.
 
-Based in Nigeria · Open to remote roles (US, UK, EU hours) · [LinkedIn](https://linkedin.com/in/henryadeleke) · henrysolomon50@gmail.com
+Based in Nigeria · Open to remote roles (US, UK, EU hours) · [Portfolio](https://henry-adeleke.github.io) · [LinkedIn](https://linkedin.com/in/henryadeleke) · henrysolomon50@gmail.com
 
 > These platforms belong to clients, so their code is private. This page summarises what I built. For the full technical write-ups (architecture, data models, workflows, AI design and engineering decisions), read the case studies:
 >
