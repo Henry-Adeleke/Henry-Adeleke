@@ -8,7 +8,9 @@ In 2026 I personally built two large production platforms: about **494,000 lines
 
 Based in Nigeria · Open to remote roles (US, UK, EU hours) · [LinkedIn](https://linkedin.com/in/henryadeleke) · henrysolomon50@gmail.com
 
-> These platforms belong to clients, so their code is private. This page explains what I built and how. Public demo projects are pinned on this profile.
+> These platforms belong to clients, so their code is private. This page summarises what I built. For the full technical write-ups (architecture, data models, workflows, AI design and engineering decisions), read the case studies:
+>
+> 📘 **[Enterprise operating system case study](https://github.com/Henry-Adeleke/enterprise-operating-system-case-study)** · 📗 **[Commerce, logistics and AI platform case study](https://github.com/Henry-Adeleke/commerce-logistics-platform-case-study)**
 
 ---
 
@@ -26,6 +28,8 @@ Based in Nigeria · Open to remote roles (US, UK, EU hours) · [LinkedIn](https:
 ---
 
 ## 1. Enterprise operating system for a multi-subsidiary group
+
+➡️ **[Read the full case study](https://github.com/Henry-Adeleke/enterprise-operating-system-case-study)**
 
 **The problem:** a group of companies ran money, people and work across spreadsheets, chats and separate tools. There was no single view, approvals were slow, and little could be audited.
 
@@ -183,6 +187,8 @@ flowchart LR
 ---
 
 ## 2. Commerce, logistics and AI platform for a food business
+
+➡️ **[Read the full case study](https://github.com/Henry-Adeleke/commerce-logistics-platform-case-study)**
 
 **The problem:** a farm-produce business needed to sell online and in store, run warehouses and suppliers, deliver to customers' doors, and keep payments, stock and driver pay in balance.
 
